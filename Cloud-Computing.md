@@ -15,16 +15,37 @@
 * IAAS - Infrastructure as a Service 
 > provides networking, computers, data storage space and other resources such as virtual-machines, block or file-based storage, load balancers, IP addresses, virtual networks
 > highest level of flexibility
-eg: EC2(AWS), Google Compute Engine(GCP), Azure, Rackspace, Digital Ocean, Linode
+_> eg: EC2(AWS), Google Compute Engine(GCP), Azure, Rackspace, Digital Ocean, Linode_
 * PAAS - Platform as a Service
 > removes the need to manage underlying infrastructure
 > helps focus on deployment and management of application
 > provides you computing platforms which typically includes operating system, programming language execution environment, database, web server
-eg: Elastic BeanStalk(AWS), Heroku, Google App Engine(GCP), Windows Azure (Microsoft)
+_> eg: Elastic BeanStalk(AWS), Heroku, Google App Engine(GCP), Windows Azure (Microsoft)_
 * SAAS - Software as a Service
 > completed product run and managed by service provider
 > Provides on-demand software and there is no need to worry about installation and setup of the application
-eg: Rekognition on ML (AWS), Gmail, Dropbox, Zoom
+_> eg: Rekognition on ML (AWS), Gmail, Dropbox, Zoom_
+* IDaaS - Identity as a service
+> is a SaaS-based identity and access management offering.
+> is the authentication infrastructure that is hosted and managed by a third-party service provider.
+> Types of identities available are:
+> _Internal Users_: Internal users are part of an organization such as employees and maintenance personnel.
+> _External Users_: External users are those who are using the product or service implemented by an organization such as business partners.
+> _Consumers_: Users who use authentication mechanisms to utilize the application such as Facebook.
+> Core aspects of IDaaS:
+> Identity Governance and Administration (IGA): Provision cloud users and enable password reset functionality.
+> Access: User authentication, SSO, and such authorization based integration.
+> Intelligence: Identity access log monitoring and reporting.
+> Multi-factor authentication is one such type of application such as GitHub where users need to submit multiple factors to access the data.
+* DaaS - Data as a Service
+> It refers to the fact that data stored in the cloud is available over the network remotely on demand, anytime of day using any type of device where data is stored on cloud service provider infrastructure.
+> The data can be included of anything such as files, entire databases, photographs, videos, website data. So it's quite ambiguous and generic in that way. Geographic location is irrelevant because when it comes to storing data in the cloud, cloud providers have the option of replicating data between their data centers around the globe, thus making the data that the user needs locally available.
+_> eg: Google Drive, Microsoft OneDrive, Flickr_
+* BPaaS - Business Process as a Service
+> is anything required for the business to function, although it may not be related to the nature of the business. For example of a business process might include payment card processing, if you want your customers to be able to purchase our goods of services with the debit card or credit card, that payment has to be processed somewhere somehow. So you might outsource that and have it run in the cloud.
+* CaaS - Communication as a Service
+> involves anything like phones, emails, messaging, video conferencing which are outsourced, handled and also responsible by cloud provider.
+_> eg: VOIP,Instant Messaging_
 
 ![](https://dachou.github.io/assets/20110326-cloudmodels.png)
 [More on Service Models](https://dachou.github.io/2018/09/28/cloud-service-models.html)
