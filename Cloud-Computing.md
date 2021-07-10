@@ -5,9 +5,6 @@
 * _Metered service usage_ - pay as you go, no rental
 * _Broad network access_ - Any network, Any time , Any location through Internet/web enabled device
 
-*  **Vertical Scaling** - Increase computing power(memory/cpu) on the same server
-*  **Horizontal Scaling** - Provisioning new servers in the load set
-
 
 ## Deployment models
 * Public - AWS, GCP, Azure
@@ -32,7 +29,8 @@
 * Cloud APIs
 * Cloud Storage
 
-
+*  _Vertical Scaling_ - Increase computing power(memory/cpu) on the same server
+*  _Horizontal Scaling_ - Provisioning new servers in the load set
 
 
 # Pros
