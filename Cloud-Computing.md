@@ -17,3 +17,4 @@
 * SAAS - Software as a Service
 
 ![](https://dachou.github.io/assets/20110326-cloudmodels.png)
+[More on Service Models](https://dachou.github.io/2018/09/28/cloud-service-models.html)
