@@ -60,10 +60,12 @@ _eg: Rekognition on ML (AWS), Gmail, Dropbox, Zoom_
 * IDaaS - Identity as a service
 > is a SaaS-based identity and access management offering.
 > is the authentication infrastructure that is hosted and managed by a third-party service provider.
+
 > Types of identities available are:
 > _Internal Users_: Internal users are part of an organization such as employees and maintenance personnel.
 > _External Users_: External users are those who are using the product or service implemented by an organization such as business partners.
 > _Consumers_: Users who use authentication mechanisms to utilize the application such as Facebook.
+
 > Core aspects of IDaaS:
 > Identity Governance and Administration (IGA): Provision cloud users and enable password reset functionality.
 > Access: User authentication, SSO, and such authorization based integration.
