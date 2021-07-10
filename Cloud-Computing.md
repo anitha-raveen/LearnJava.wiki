@@ -29,6 +29,7 @@
 * Cloud APIs
 * Cloud Storage
 
+# Scaling
 *  _Vertical Scaling_ - Increase computing power(memory/cpu) on the same server
 *  _Horizontal Scaling_ - Provisioning new servers in the load set
 
