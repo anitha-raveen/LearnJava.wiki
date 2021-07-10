@@ -5,8 +5,8 @@
 * _Metered service usage_ - pay as you go, no rental
 * _Broad network access_ - Any network, Any time , Any location through Internet/web enabled device
 
-**Vertical Scaling** - Increase computing power(memory/cpu) on the same server
-**Horizontal Scaling** - Provisioning new servers in the load set
+*  **Vertical Scaling** - Increase computing power(memory/cpu) on the same server
+*  **Horizontal Scaling** - Provisioning new servers in the load set
 
 
 ## Deployment models
