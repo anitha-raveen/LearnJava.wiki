@@ -7,10 +7,36 @@
 
 
 ## Deployment models
-* Public - AWS, GCP, Azure
-* Private - cloud operated by single organization (maintained by org or 3P)
-* Hybrid - Public + Private
-
+* Public 
+> Public cloud is a cloud environment owned by a third-party cloud provider that enables availability of resources such as applications, virtual machines, etc., to the general public over the internet.
+> A public cloud being a fully virtualized environment provides services in a multi-tenant fashion. Each tenant's data remains separated from other's data.
+> Success of a public cloud relies on a high bandwidth network connectivity enabling faster data transmission
+> _eg: AWS, GCP, Azure_
+* Private
+> Private cloud is also recognized as an internal cloud or corporate cloud.
+> Usually built and owned within an organization and is a secured cloud-based environment accessible only for the organization.
+> In a private cloud:
+> Administration can be done either by an internal or by an outsourced staff.
+> Same organization technically plays both the roles of cloud consumer and cloud provider.
+> Private cloud is most ideal for the organizations which require direct control over the environments to meet security and business compliance requirements.
+> **Benefits** 
+> * _Higher Security and Privacy_: Achieved using access restrictions to connections made to resources.
+> * _Legal Compliance_: Can be deployed in accordance with any retention and access-control policies.
+> * _Better Control_: Since private cloud can be accessed only by a single organization, that organization will configure and manage it based on their needs
+* Hybrid
+> Hybrid cloud environment is the combination of both private and public clouds.
+> Organizations use a Hybrid cloud to deploy private clouds for critical workloads and a public cloud to host less critical (or less sensitive) workloads.
+> An e-commerce website could be an ideal example. It can be hosted within a private cloud for better security, while its brochure site can be hosted within a public cloud for cost-effectiveness.
+> Pre-requisites_
+> * Availability of a Public IaaS platform (such as AWS, Microsoft Azure)._
+> * Availability of a private cloud ( on-premises or through a private cloud provider)._
+> * Ensure adequate WAN (wide area network) connectivity between the two cloud environments._
+* Community
+> A community cloud is a multi-tenant platform allowing several groups with the same purpose to work on a single platform.
+> Similar to a public cloud but with access restricted to a limited set of people.
+> Owned jointly by the community members or by a third-party cloud provider.
+> The community members typically own the responsibility for defining and evolving the cloud environment.
+> _Suitable for joint ventures, research organizations._
 ## Service models
 * IAAS - Infrastructure as a Service 
 > provides networking, computers, data storage space and other resources such as virtual-machines, block or file-based storage, load balancers, IP addresses, virtual networks
