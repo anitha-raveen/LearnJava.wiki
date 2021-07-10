@@ -28,8 +28,10 @@ Virtualization creates virtual hardware for the VM
 Virtualization varies depending upon the resources you deal with:
 
 1. Hardware Virtualization
-Hardware virtualization or server virtualization is the concept where you generally create a virtual machine on top of physical hardware. The hypervisor manages the virtual environment.
+> Hardware virtualization or server virtualization is the concept where you generally create a virtual machine on top of physical hardware. The hypervisor manages the virtual environment.
+
 Types
+
 * Full virtualization
 > A technique in which user service requests are separated from physical hardware. The OS and the necessary software run on top of the virtual machine. The Guest OSs are unaware of virtualization.
 > VMware Workstation, Virtual Box, and Hyper-V are few products that support full virtualization.
