@@ -13,8 +13,18 @@
 
 ## Service models
 * IAAS - Infrastructure as a Service 
+> provides networking, computers, data storage space and other resources such as virtual-machines, block or file-based storage, load balancers, IP addresses, virtual networks
+> highest level of flexibility
+eg: EC2(AWS), Google Compute Engine(GCP), Azure, Rackspace, Digital Ocean, Linode
 * PAAS - Platform as a Service
+> removes the need to manage underlying infrastructure
+> helps focus on deployment and management of application
+> provides you computing platforms which typically includes operating system, programming language execution environment, database, web server
+eg: Elastic BeanStalk(AWS), Heroku, Google App Engine(GCP), Windows Azure (Microsoft)
 * SAAS - Software as a Service
+> completed product run and managed by service provider
+> Provides on-demand software and there is no need to worry about installation and setup of the application
+eg: Rekognition on ML (AWS), Gmail, Dropbox, Zoom
 
 ![](https://dachou.github.io/assets/20110326-cloudmodels.png)
 [More on Service Models](https://dachou.github.io/2018/09/28/cloud-service-models.html)
@@ -41,4 +51,7 @@
 * DR - robust & fast and easy recovery 
 * Maintenance - less
 * Pay as you GO - payments
+* Compute - pay for compute time 
+* Storage - pay for data stored in cloud
+* Network - Data transfer OUT of cloud. Data transfer IN is free
 * 24*7 availability and accessibility
