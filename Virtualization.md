@@ -34,8 +34,9 @@ Types
 > A technique in which user service requests are separated from physical hardware. The OS and the necessary software run on top of the virtual machine. The Guest OSs are unaware of virtualization.
 > VMware Workstation, Virtual Box, and Hyper-V are few products that support full virtualization.
 * Para virtualization
-> A technique in which user service requests are separated from physical hardware. The OS and the necessary software run on top of the virtual machine. The Guest OSs are unaware of virtualization.
-> VMware Workstation, Virtual Box, and Hyper-V are few products that support full virtualization.
+> Para-Virtualization is a technique that offers a software interface to the virtual machines. This interface will be similar but not identical to the underlying hardware-software interface. It is used to execute critical tasks in the host as against the virtual host.
+> Guest OS recognizes the presence of the hypervisor and communicates directly with it.
+> Xen, Oracle VM for X86 are some of few examples.
 * Emulation virtualization
 2. Software Virtualization
 > Software or application virtualization encapsulates or abstracts the programs/applications from the underlying hardware on which it is executed.
